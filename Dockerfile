@@ -2,8 +2,8 @@
 # check=error=true
 
 # This Dockerfile is designed for production, not development. Use with Kamal or build'n'run by hand:
-# docker build -t tab_api .
-# docker run -d -p 80:80 -e RAILS_MASTER_KEY=<value from config/master.key> --name tab_api tab_api
+# docker build -t league_dues_v2 .
+# docker run -d -p 80:80 -e RAILS_MASTER_KEY=<value from config/master.key> --name league_dues_v2 league_dues_v2
 
 # For a containerized dev environment, see Dev Containers: https://guides.rubyonrails.org/getting_started_with_devcontainer.html
 
